@@ -6,5 +6,6 @@
 - [ユーザ情報の取得](https://qiita.com/dbgso/items/a95a3364d9a8c67f3387)
 
 ユーザー情報を取得するためには、slackAPIのOAuth&Permissionsのscopesでuser:readの権限を持たせる必要がある。
+また、権限を変更すれば、アプリを再インストールする必要がある。
 
 これらを参考にして,DBの定義や,artisanコマンドを作成していく
