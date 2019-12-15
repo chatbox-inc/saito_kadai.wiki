@@ -1,6 +1,3 @@
-# slack App作成方法
-[slack Appの作り方](https://qiita.com/yuukiw00w/items/94e4495fc593cfbda45c)
-を参照。
 
 https://api.slack.com/apps 
 のcreate new appでappを作成する。
@@ -15,3 +12,4 @@ https://api.slack.com/apps
 が出てくる。
 
 incoming webhookや、slash commandの設定は、Add features~で行う。
+scopeの設定は、Install~で行う。
