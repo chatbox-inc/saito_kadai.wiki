@@ -13,7 +13,7 @@ https://api.slack.com/apps
 
 
 - incoming webhookや、slash commandの設定は、Add features~で行う。
-- scopeの設定は、Install~で行う。
+- scopeの設定は、Add features~のPermisionで行う。
 
 参照
 [Qiita SlackAppの作成方法](https://qiita.com/yuukiw00w/items/94e4495fc593cfbda45c)
