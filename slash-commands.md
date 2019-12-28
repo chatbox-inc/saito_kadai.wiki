@@ -1,0 +1,1 @@
+[slash commands 公式](https://api.slack.com/interactivity/slash-commands)
